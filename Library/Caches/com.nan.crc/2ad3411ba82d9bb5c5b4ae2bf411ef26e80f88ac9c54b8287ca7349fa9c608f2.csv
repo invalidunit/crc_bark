@@ -101,6 +101,7 @@ com.cydiageek.passcodepercent,PasscodePercent,1.0.0,iphoneos-arm64
 com.cydiageek.percenttimepulsate,PercentTimePulsate,1.0.2,iphoneos-arm64
 com.cydiageek.phonebrighter,PhoneBrighter,1.0.1,iphoneos-arm64
 com.cydiageek.playmusiconrecord,PlayMusicOnRecord,1.0.5,iphoneos-arm64
+com.cydiageek.propercalltimes,ProperCallTimes,1.0.0,iphoneos-arm64
 com.cydiageek.reachcolorlock,ReachColorLock,1.0.1,iphoneos-arm64
 com.cydiageek.recordconfirm,RecordConfirm,1.0.0,iphoneos-arm64
 com.cydiageek.shortswipe,ShortSwipe,1.0.1,iphoneos-arm64
@@ -222,6 +223,7 @@ net.joebruce.uninstallguard,UninstallGuard(卸载守护者) - forbid removing Ap
 net.limneos.livecalltranslator,Live Call Translator,0.1-41,iphoneos-arm64
 netskao.wechatpurification,微信净化,2026.04-6,iphoneos-arm64
 org.thebigboss.locationpin,LocationPin,1.2.1-1,iphoneos-arm64
+org.thebigboss.redditnsfwskip,Reddit NSFW Skip,1.3.0,iphoneos-arm64
 org.thebigboss.whatsapprevael,Whatsapp Revael,10.23,iphoneos-arm64
 org.thebigboss.xonlyopcomments,XOnlyOPComments,1.3.1,iphoneos-arm64
 preferenceloader,PreferenceLoader,2.2.8,iphoneos-arm64
