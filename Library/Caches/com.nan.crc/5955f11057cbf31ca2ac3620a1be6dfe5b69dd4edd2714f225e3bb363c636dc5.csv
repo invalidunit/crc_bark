@@ -15,14 +15,14 @@ com.82flex.iconrestore,Icon Restore,1.7,iphoneos-arm64
 com.82flex.kayoko,Kayoko,4.3,iphoneos-arm64
 com.82flex.noredirect,No Redirect,2.1,iphoneos-arm64
 com.82flex.ohmyinsets,Oh My Insets,1.2,iphoneos-arm64
-com.82flex.panoramicview,PanoramicView,1.1.5,iphoneos-arm64
+com.82flex.panoramicview,PanoramicView,1.2.1,iphoneos-arm64
 com.82flex.removewidgetbg,Remove Widget Background,2.1.1,iphoneos-arm64
 com.82flex.singlemute,Single Mute,1.7,iphoneos-arm64
 com.82flex.singlevpn,Single VPN,2.0,iphoneos-arm64
 com.82flex.touchvis,Touch-Viz,4.2,iphoneos-arm64
 com.82flex.trollvnc,TrollVNC JB,3.2-272,iphoneos-arm64
 com.82flex.unseen,Unseen,0.0.5,iphoneos-arm64
-com.aadios.anxietea,AnxieTea,1.1.0,iphoneos-arm64
+com.aadios.anxietea,AnxieTea,1.2.0,iphoneos-arm64
 com.aadios.camhop,CamHop,1.0.0,iphoneos-arm64
 com.aadios.lasso,Lasso,1.2.0,iphoneos-arm64
 com.aadios.nightstand,Nightstand,1.0.0,iphoneos-arm64
@@ -54,7 +54,7 @@ com.BeBarhoum.Lucent,Lucent,2.3,iphoneos-arm64
 com.bengiannis.complications,Complications,4.0,iphoneos-arm
 com.bengiannis.manta,Manta,1.0.3,iphoneos-arm
 com.bengiannis.velaris,Velaris,1.1,iphoneos-arm
-com.besiktasliseba.macstatusbaranddock,MacStatusBar&Dock,1.8.9.2,iphoneos-arm64
+com.besiktasliseba.macstatusbaranddock,MacStatusBar&Dock,1.8.9.3,iphoneos-arm64
 com.blacknoisy.prism,Prism,1.6.4,iphoneos-arm64
 com.blacknoisy.transneo,TransNeo,1.0.1,iphoneos-arm64
 com.bossgfx.elysian,Elysian,1.4,iphoneos-arm64
@@ -350,7 +350,7 @@ com.peterdev.nothanks,BoardBanner13 (iOS 12~13),2.1.2,iphoneos-arm
 com.peterdev.powerguard,PowerGuard,2.0.3,iphoneos-arm
 com.peterdev.xeon,Xeon Lite,1.1.3,iphoneos-arm
 com.pitroytech.5rowpro,5Row Pro,1.20.0,iphoneos-arm64
-com.pitroytech.wificrush,WifiCrush,1.0.2,iphoneos-arm64
+com.pitroytech.wificrush,WifiCrush,1.1.0,iphoneos-arm64
 com.pixelomer.shijima-ios,Shijima (Shimeji for iOS),1.3.3,iphoneos-arm64
 com.pixelomer.shijima-ios-demo,Shijima Demo (Shimeji for iOS),1.0.3-demo,iphoneos-arm64
 com.pliskin.drawios,Draw iOS,1.3.4,iphoneos-arm64
