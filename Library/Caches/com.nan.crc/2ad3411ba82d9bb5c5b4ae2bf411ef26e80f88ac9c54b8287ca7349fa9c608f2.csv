@@ -138,10 +138,11 @@ com.edualexxis.lsbhide,LSBHide,1.0,iphoneos-arm64
 com.erik.applockerplus,App加锁助手(App Lock),7.6.5,iphoneos-arm64
 com.erik.appnotify,AppNotify,1.2.0,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
+com.erik.edgering.rootless,来电流光(EdgeRing),1.1.1,iphoneos-arm64
 com.erik.inapplock,In-App Locker(App内部锁),2.0.0,iphoneos-arm64
-com.erik.notifycustom,通知定制(NotifyCustom),1.8.1,iphoneos-arm64
+com.erik.notifycustom,通知定制(NotifyCustom),1.8.7,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
-com.erik.unlocksentinel.rootless,解锁守卫(Unlock Sentinel),0.1.39,iphoneos-arm64
+com.erik.unlocksentinel.rootless,解锁守卫(Unlock Sentinel) Rootless,0.1.40,iphoneos-arm64
 com.ethanrdoesmc.dawn,Dawn,1.2,iphoneos-arm64
 com.flex2areo.apptools15rootless,AppTools,1.0.3,iphoneos-arm64
 com.iadam1n.statusfolder,StatusFolder,1.0.2,iphoneos-arm64
@@ -212,7 +213,7 @@ me.health.app,改个步数-专业的步数修改软件,3.2.0,iphoneos-arm64
 me.ikghd.lsfcdenied,LSFCDenied,0.0.5,iphoneos-arm64
 me.liuming.apphider,App Hider(应用隐藏助手)-Make Apps disappeared from SpringBoard,2.3.0,iphoneos-arm64
 me.liuming.locationexpert,虚拟定位专家(GPS Faker Expert)-模拟导航，扫街,3.3.9,iphoneos-arm64
-me.liuming.locationhelper,虚拟定位助手 GPS Faker,5.7.5,iphoneos-arm64
+me.liuming.locationhelper,虚拟定位助手 GPS Faker,5.7.6,iphoneos-arm64
 me.lochook.app,定个位-专业的位置修改软件,5.4.0,iphoneos-arm64
 net.ajbbo.acgps,ACGPS,1.0,iphoneos-arm64
 net.joebruce.fakepicture,FakePicture(拍照替换)-taking pseudo selfie,1.9.2,iphoneos-arm64
