@@ -78,7 +78,7 @@ com.cydiageek.marina,Marina,1.2.4,iphoneos-arm64
 com.cydiageek.messagedatetime,MessageDateTime,1.0.1,iphoneos-arm64
 com.cydiageek.morelinesnotifications,MoreLinesNotifications,1.0.6,iphoneos-arm64
 com.cydiageek.msgnometacircle,MSGNoMetaCircle,1.0.0,iphoneos-arm64
-com.cydiageek.myautolock,MyAutoLock,1.0.2,iphoneos-arm64
+com.cydiageek.myautolock,MyAutoLock,1.0.3,iphoneos-arm64
 com.cydiageek.myccstatuslabel,MyCCStatusLabel,1.0.1-1,iphoneos-arm64
 com.cydiageek.myscrollingbars,MyScrollingBars,1.0.1,iphoneos-arm64
 com.cydiageek.myswitches,MySwitches,1.0.8,iphoneos-arm64
@@ -150,6 +150,7 @@ com.iamdega.mginspector,MGInspector,1.0.0,iphoneos-arm64
 com.iamdega.notificationhub,NotificationHub,1.0.3,iphoneos-arm64
 com.icraze.easynotifications,Easy Notifications,3.0,iphoneos-arm64
 com.iface360.pandabeautyloader,Panda Beauty Assistant(熊猫美颜助手),1.2.0,iphoneos-arm64
+com.jinchunyou.dblyrics,逐光 (ZhuGuang),1.4.2,iphoneos-arm64
 com.kingpuffdaddi.control-center.ccvibration,CCVibration,1.0.4,iphoneos-arm64
 com.kingpuffdaddi.control-center.ccvpn,CCVPN,1.0.6,iphoneos-arm64
 com.kingpuffdaddi.hotspotqr,HotspotQR,1.1.3,iphoneos-arm64
