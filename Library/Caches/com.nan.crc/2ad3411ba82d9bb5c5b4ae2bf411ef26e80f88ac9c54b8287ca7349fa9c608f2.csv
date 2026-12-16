@@ -138,10 +138,11 @@ com.edualexxis.lsbhide,LSBHide,1.0,iphoneos-arm64
 com.erik.applockerplus,App加锁助手(App Lock),7.6.5,iphoneos-arm64
 com.erik.appnotify,AppNotify,1.2.0,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
-com.erik.edgering.rootless,来电流光(EdgeRing),1.1.1,iphoneos-arm64
+com.erik.edgering.rootless,来电流光(EdgeRing),1.1.4,iphoneos-arm64
 com.erik.inapplock,In-App Locker(App内部锁),2.0.0,iphoneos-arm64
 com.erik.notifycustom,通知定制(NotifyCustom),1.8.7,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
+com.erik.siricall,Siri来电(SiriCall),1.0.2,iphoneos-arm64
 com.erik.unlocksentinel.rootless,解锁守卫(Unlock Sentinel) Rootless,0.1.40,iphoneos-arm64
 com.ethanrdoesmc.dawn,Dawn,1.2,iphoneos-arm64
 com.flex2areo.apptools15rootless,AppTools,1.0.3,iphoneos-arm64
@@ -176,7 +177,7 @@ com.nowesr.wafonts,WAFonts,2.0.0,iphoneos-arm64
 com.omar.orbit,HaloBar,0.6.1,iphoneos-arm64
 com.opa334.altlist,AltList,1.0.11,iphoneos-arm64
 com.opa334.ccsupport,CCSupport,1.3.13-2,iphoneos-arm64
-com.opa334.choicy,Choicy,1.5.4-2,iphoneos-arm64
+com.opa334.choicy,Choicy,1.5.5-3,iphoneos-arm64
 com.opa334.libsandy,libSandy,1.1.6-4,iphoneos-arm64
 com.opa334.libundirect,libundirect,1.1.6,iphoneos-arm64
 com.qn.bettertelex,BetterTelex,0.2.1,iphoneos-arm64
@@ -220,7 +221,7 @@ net.ajbbo.acgps,ACGPS,1.0,iphoneos-arm64
 net.joebruce.fakepicture,FakePicture(拍照替换)-taking pseudo selfie,1.9.2,iphoneos-arm64
 net.joebruce.fakeqrcode,FakeQRCode(二维码替换)-scan pseudo barcode,1.2.9,iphoneos-arm64
 net.joebruce.gpsmaster,GPS Master(GPS定位大师)-Fake NavigationLocation Spoofer,2.2.7,iphoneos-arm64
-net.joebruce.respringhelper,Respring Helper(重启桌面)-restart SpringBoard,1.5.6,iphoneos-arm64
+net.joebruce.respringhelper,Respring Helper(重启桌面)-restart SpringBoard,1.5.7,iphoneos-arm64
 net.joebruce.uninstallguard,UninstallGuard(卸载守护者) - forbid removing Apps,1.5.6,iphoneos-arm64
 net.limneos.livecalltranslator,Live Call Translator,0.1-41,iphoneos-arm64
 netskao.wechatpurification,微信净化,2026.04-6,iphoneos-arm64
