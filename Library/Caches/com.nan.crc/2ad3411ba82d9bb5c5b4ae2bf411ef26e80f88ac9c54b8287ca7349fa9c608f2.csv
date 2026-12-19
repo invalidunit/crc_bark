@@ -140,7 +140,7 @@ com.erik.appnotify,模拟通知(FakeNotify),1.2.3,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
 com.erik.edgering.rootless,来电流光(EdgeRing),1.2.0,iphoneos-arm64
 com.erik.inapplock,In-App Locker(App内部锁),2.0.0,iphoneos-arm64
-com.erik.notifycustom,通知定制(NotifyCustom),1.8.7,iphoneos-arm64
+com.erik.notifycustom,通知定制(NotifyCustom),1.8.16,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
 com.erik.siricall,Siri来电(SiriCall),1.0.2,iphoneos-arm64
 com.erik.tracecue,指映TraceCue,1.0.0,iphoneos-arm64
