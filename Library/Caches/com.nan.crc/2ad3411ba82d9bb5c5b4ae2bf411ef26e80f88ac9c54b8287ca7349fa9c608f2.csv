@@ -140,6 +140,7 @@ com.erik.appnotify,模拟通知(FakeNotify),1.2.3,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
 com.erik.edgering.rootless,来电流光(EdgeRing),1.2.0,iphoneos-arm64
 com.erik.inapplock,In-App Locker(App内部锁),2.0.0,iphoneos-arm64
+com.erik.lumapulse,LumaPulse 闪律,1.5.9,iphoneos-arm64
 com.erik.notifycustom,通知定制(NotifyCustom),1.8.16,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
 com.erik.siricall,Siri来电(SiriCall),1.0.2,iphoneos-arm64
@@ -151,6 +152,7 @@ com.iadam1n.statusfolder,StatusFolder,1.0.2,iphoneos-arm64
 com.iamdega.mginspector,MGInspector,1.0.0,iphoneos-arm64
 com.iamdega.notificationhub,NotificationHub,1.0.3,iphoneos-arm64
 com.icraze.easynotifications,Easy Notifications,3.0,iphoneos-arm64
+com.idan.bdyytgg,波点音乐跳广告,1.0.0,iphoneos-arm64
 com.iface360.pandabeautyloader,Panda Beauty Assistant(熊猫美颜助手),1.2.0,iphoneos-arm64
 com.jinchunyou.dblyrics,逐光 (ZhuGuang),1.4.2,iphoneos-arm64
 com.kingpuffdaddi.control-center.ccvibration,CCVibration,1.0.4,iphoneos-arm64
@@ -169,6 +171,7 @@ com.mohamedjj.fakegpssystemwide,FakeGPSSystemWide,1.2.27,iphoneos-arm64
 com.mohamedjj.magiclocation,MagicLocation,0.2.0,iphoneos-arm64
 com.mohamedjj.mjvirtualcamera,CamVortex Pro,1.0.4,iphoneos-arm64
 com.mohamedjj.settingshide,Hide Anything in Settings,0.2.9,iphoneos-arm64
+com.mohamedjj.storageclean,StorageClean,1.0.2,iphoneos-arm64
 com.mohamedjj.theftguard,The Guardian,4.3.2,iphoneos-arm64
 com.mostafa89.celltic,CellTic,1.3.1,iphoneos-arm64
 com.na9.tiktok,NA9 For TikTok,1.0~beta5-2+debug,iphoneos-arm64
@@ -207,7 +210,7 @@ fun.asmo.analyticswechat,微信分析 (AnalyticsWeChat),1.2.0,iphoneos-arm64
 im.mjh.fakeperm,虚拟权限 · Fake Permission,8.7.1,iphoneos-arm64
 info.mostafa89.infobar,Tapii,1.2.0,iphoneos-arm64
 ios.cajb.videodownloader,网页视频下载器Web Video Downloader-缓存网站视频,2.7.5,iphoneos-arm64
-jb.acc.gpsmanager,GPS Manager(GPS定位管家),2.3.3,iphoneos-arm64
+jb.acc.gpsmanager,GPS Manager(GPS定位管家),2.3.4,iphoneos-arm64
 jp.r-plus.doublecut,DoubleCut,0.8,iphoneos-arm64
 jp.r-plus.slidecut,SlideCut,0.9,iphoneos-arm64
 jp.r-plus.swipeshiftcaret,SwipeShiftCaret,1.11,iphoneos-arm64
