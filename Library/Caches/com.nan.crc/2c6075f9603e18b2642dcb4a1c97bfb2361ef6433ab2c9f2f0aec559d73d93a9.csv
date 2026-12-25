@@ -1,4 +1,6 @@
 Package,Name,Version,Architecture
+com.icraze.boringsslcertfix,BoringSSLCertFix,1.2,iphoneos-arm64e
+com.icraze.mobilebackupfix,MobileBackupFix,1.0,iphoneos-arm64e
 com.nan.3dbadgeclear,3DBadgeClear,1.6.8,iphoneos-arm
 com.nan.apfs-deletefs,APFS Deletefs,0.2.1,iphoneos-arm
 com.nan.apfs-snapshot,APFS Snapshot,0.1.0,iphoneos-arm
