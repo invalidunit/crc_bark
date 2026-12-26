@@ -46,6 +46,7 @@ com.cydiageek.clearpipbg,ClearPiPBG,1.0.0,iphoneos-arm64
 com.cydiageek.color3dicons,Color3DIcons,1.0.4,iphoneos-arm64
 com.cydiageek.confirmtosend,ConfirmToSend,1.1.6,iphoneos-arm64
 com.cydiageek.copyrecentsmaps,CopyRecentsMaps,1.0.0,iphoneos-arm64
+com.cydiageek.countingnotes,countingNotes,1.0.1,iphoneos-arm64
 com.cydiageek.coysim,CoySIM,1.6.6,iphoneos-arm64
 com.cydiageek.cthulhu,Cthulhu,1.1.0,iphoneos-arm64
 com.cydiageek.customcallbackground,CustomCallBackground,1.0.4,iphoneos-arm64
@@ -115,6 +116,7 @@ com.cydiageek.spotiplaypauseconfirm,SpotiPlayPauseConfirm,1.0.1,iphoneos-arm64
 com.cydiageek.spotlightfolderjump,SpotlightFolderJump,1.0.0,iphoneos-arm64
 com.cydiageek.spotlightless11,Spotlightless11,1.1.7,iphoneos-arm64
 com.cydiageek.springanimations,SpringAnimations,1.1.1,iphoneos-arm64
+com.cydiageek.switcherlens,SwitcherLens,1.0.0,iphoneos-arm64
 com.cydiageek.tabbaraptic,TabBaraptic,1.0.3,iphoneos-arm64
 com.cydiageek.tabbarscontrol,TabBarsControl,1.0.8,iphoneos-arm64
 com.cydiageek.tapmediaconfirm,TapMediaConfirm,1.0.0,iphoneos-arm64
@@ -138,10 +140,10 @@ com.edualexxis.lsbhide,LSBHide,1.0,iphoneos-arm64
 com.erik.applockerplus,App加锁助手(App Lock),7.6.5,iphoneos-arm64
 com.erik.appnotify,模拟通知(FakeNotify),1.2.3,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
-com.erik.edgering.rootless,来电流光(EdgeRing),1.2.0,iphoneos-arm64
+com.erik.edgering.rootless,来电流光(EdgeRing),1.2.3,iphoneos-arm64
 com.erik.inapplock,In-App Locker(App内部锁),2.0.0,iphoneos-arm64
 com.erik.lumapulse,LumaPulse 闪律,1.5.9,iphoneos-arm64
-com.erik.notifycustom,通知定制(NotifyCustom),1.8.16,iphoneos-arm64
+com.erik.notifycustom,通知定制(NotifyCustom),1.8.18,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
 com.erik.siricall,Siri来电(SiriCall),1.0.2,iphoneos-arm64
 com.erik.tracecue,指映TraceCue,1.0.0,iphoneos-arm64
@@ -177,6 +179,7 @@ com.mostafa89.celltic,CellTic,1.3.1,iphoneos-arm64
 com.na9.tiktok,NA9 For TikTok,1.0~beta5-2+debug,iphoneos-arm64
 com.netskao.qqipadmodelogin,QQiPadModeLogin,1.1-1,iphoneos-arm64
 com.netskao.twitternoads,Twitter NoAds,1.1-1,iphoneos-arm64
+com.noor.noorspeed,NoorSpeed,0.6.0,iphoneos-arm
 com.nowesr.wafonts,WAFonts,2.0.0,iphoneos-arm64
 com.omar.orbit,HaloBar,0.6.1,iphoneos-arm64
 com.opa334.altlist,AltList,1.0.11,iphoneos-arm64
@@ -217,7 +220,7 @@ jp.r-plus.swipeshiftcaret,SwipeShiftCaret,1.11,iphoneos-arm64
 me.afhook.app,改个应用-专业的应用修改软件,3.8.0,iphoneos-arm64
 me.health.app,改个步数-专业的步数修改软件,3.2.0,iphoneos-arm64
 me.ikghd.lsfcdenied,LSFCDenied,0.0.5,iphoneos-arm64
-me.liuming.apphider,App Hider(应用隐藏助手)-Make Apps disappeared from SpringBoard,2.3.0,iphoneos-arm64
+me.liuming.apphider,App Hider(应用隐藏助手)-Make Apps disappeared from SpringBoard,2.3.1,iphoneos-arm64
 me.liuming.locationexpert,虚拟定位专家(GPS Faker Expert)-模拟导航，扫街,3.3.9,iphoneos-arm64
 me.liuming.locationhelper,虚拟定位助手 GPS Faker,5.7.6,iphoneos-arm64
 me.lochook.app,定个位-专业的位置修改软件,5.4.0,iphoneos-arm64
