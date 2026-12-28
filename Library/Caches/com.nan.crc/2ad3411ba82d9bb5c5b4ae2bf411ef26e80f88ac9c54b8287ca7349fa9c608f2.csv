@@ -19,6 +19,7 @@ cn.zqbb.orzfolder,Hello Folder,1.6.1-3,iphoneos-arm64
 com.0xkuj.blockwaupdates,Block WA Updates,1.1,iphoneos-arm64
 com.0xkuj.deleteallalarms,GlobAlarmSettings,2.0.2,iphoneos-arm64
 com.aadios.unknowncalls,Unknowns,1.6.0,iphoneos-arm64
+com.ahmad4maylod.swipeicon,SwipeIcon,1.0.3,iphoneos-arm64
 com.bi8abo.dingtalk,钉钉助手-Rootless,1.0.3,iphoneos-arm64
 com.cannathea.afc2d-arm64,Apple File Conduit "2" (iOS 11+ arm64),1.2.1,iphoneos-arm64
 com.cm90.watranslator,WATranslator,2.3,iphoneos-arm64
@@ -179,7 +180,9 @@ com.mostafa89.celltic,CellTic,1.3.1,iphoneos-arm64
 com.na9.tiktok,NA9 For TikTok,1.0~beta5-2+debug,iphoneos-arm64
 com.netskao.qqipadmodelogin,QQiPadModeLogin,1.1-1,iphoneos-arm64
 com.netskao.twitternoads,Twitter NoAds,1.1-1,iphoneos-arm64
-com.noor.noorspeed,NoorSpeed,0.6.0,iphoneos-arm
+com.noor.noorgame,NoorGame,1.3.1,iphoneos-arm64
+com.noor.noorglass,NoorGlass,1.4.0,iphoneos-arm64
+com.noor.noorspeed,NoorSpeed,0.6.0-1,iphoneos-arm64
 com.nowesr.wafonts,WAFonts,2.0.0,iphoneos-arm64
 com.omar.orbit,HaloBar,0.6.1,iphoneos-arm64
 com.opa334.altlist,AltList,1.0.11,iphoneos-arm64
