@@ -138,7 +138,7 @@ com.dvntm.showmytouches,ShowMyTouches,1.1.2,iphoneos-arm
 com.dvntm.walegacy,WALegacy,0.0.3-1,iphoneos-arm64
 com.edualexxis.gphotospixeltweak,Gphotos Spoof,1.1.0,iphoneos-arm
 com.edualexxis.lsbhide,LSBHide,1.0,iphoneos-arm64
-com.erik.applockerplus,App加锁助手(App Lock),7.6.5,iphoneos-arm64
+com.erik.applockerplus,App加锁助手(App Locker),7.7.1,iphoneos-arm64
 com.erik.appnotify,模拟通知(FakeNotify),1.2.3,iphoneos-arm64
 com.erik.appsession,APP演示(App Demo),0.8.11,iphoneos-arm64
 com.erik.dualspace,双境 DualSpace,1.0.0,iphoneos-arm64
@@ -150,7 +150,7 @@ com.erik.notifycustom,通知定制(NotifyCustom),1.8.18,iphoneos-arm64
 com.erik.revealloader,RevealLoader for 24&50,1.0.1,iphoneos-arm64
 com.erik.siricall,Siri来电(SiriCall),1.0.2,iphoneos-arm64
 com.erik.tracecue,指映TraceCue,1.0.0,iphoneos-arm64
-com.erik.unlocksentinel.rootless,解锁守卫(Unlock Sentinel) Rootless,0.1.40,iphoneos-arm64
+com.erik.unlocksentinel.rootless,解锁守卫(LockReel),0.1.49,iphoneos-arm64
 com.erik.walletnfc,Wallet NFC / 钱包NFC,1.0.0,iphoneos-arm64
 com.ethanrdoesmc.dawn,Dawn,1.2,iphoneos-arm64
 com.flex2areo.apptools15rootless,AppTools,1.0.3,iphoneos-arm64
