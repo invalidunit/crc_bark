@@ -46,6 +46,7 @@ com.cheeco.emotive,Emotive,1.1.5,iphoneos-arm
 com.cheeco.emotivedark,Emotive Dark,1.0,iphoneos-arm
 com.christian.dust,Dust,1.0,iphoneos-arm64
 com.christian.fakeloc,Fake Location,1.3.3,iphoneos-arm64
+com.christian.fakevoice,Fake Voice,1.0.2,iphoneos-arm64
 com.christian.glassshine,Glass Shine,1.1,iphoneos-arm64
 com.christian.pop,Pop,1.0.1,iphoneos-arm64
 com.christian.voilage,Voilage,1.3.1,iphoneos-arm64
@@ -117,13 +118,13 @@ com.ps.yougroupsettings,YouGroupSettings,1.0.9,iphoneos-arm64
 com.qiop1379.swipeextenderx,SwipeExtenderX,1.6.1~2,iphoneos-arm64
 com.rileytestut.altdaemon,AltDaemon,1.0.1,iphoneos-arm
 com.ryannair05.audiosnapshotserver,AudioSnapshotServer,2.1.2,iphoneos-arm
-com.ryannair05.audiosnapshotserver2,AudioSnapshotServer 2,2.1,iphoneos-arm64
+com.ryannair05.audiosnapshotserver2,AudioSnapshotServer 2,2.2,iphoneos-arm64
 com.ryannair05.cask3,Cask 3,1.0.3,iphoneos-arm64
 com.ryannair05.chromaflow,ChromaFlow,1.0.3,iphoneos-arm64
 com.ryannair05.cylinder,Cylinder Reborn,1.2.1,iphoneos-arm64
-com.ryannair05.libmitsuha6,libmitsuha6,2.1,iphoneos-arm64
+com.ryannair05.libmitsuha6,libmitsuha6,2.2,iphoneos-arm64
 com.ryannair05.libmitsuhaforever,libmitsuhaforever,1.4.2,iphoneos-arm
-com.ryannair05.mitsuha6,Mitsuha 6,2.0,iphoneos-arm64
+com.ryannair05.mitsuha6,Mitsuha 6,2.2,iphoneos-arm64
 com.ryannair05.mitsuhaforever,Mitsuha Forever,1.4.3,iphoneos-arm
 com.semvis.sonitus,Sonitus,1.0.7,iphoneos-arm64
 com.sensetechlab.duodash,DuoDash,1.1.7.2,iphoneos-arm64
