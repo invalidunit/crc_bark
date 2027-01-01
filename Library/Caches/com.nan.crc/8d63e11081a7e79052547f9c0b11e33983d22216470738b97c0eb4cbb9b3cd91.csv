@@ -3,7 +3,7 @@ app.legizmo.moonstone,Legizmo 'Moonstone',6.3,iphoneos-arm64
 arpoison,arpoison,0.7-1,iphoneos-arm
 awzedesign.swika,Swika,1.0,iphoneos-arm
 ca.kirara.voltage,Eyeplugs,1.6.3,iphoneos-arm
-com.adam.livingicons,Haraka,2.0.5,iphoneos-arm64
+com.adam.livingicons,Haraka,2.0.6,iphoneos-arm64
 com.alphastream.linearforjuice,Linear for Juice (obsolete package),1.2,iphoneos-arm
 com.alphastream.linearforsb,Linear for Status Bar,1.4.2,iphoneos-arm64
 com.amywhile.aemulo,Aemulo,1.2,iphoneos-arm
@@ -24,6 +24,7 @@ com.antoine.senri,Senri,1.1,iphoneos-arm64
 com.antonym.deck,Deck,1.3.0,iphoneos-arm64
 com.antonym.drift,Drift,1.2.0,iphoneos-arm64
 com.antonym.easyswipe,EasySwipe,1.0.2,iphoneos-arm64
+com.antonym.fanfare,Fanfare,1.0.0,iphoneos-arm64
 com.antonym.glint,Glint,1.7.0,iphoneos-arm64
 com.antonym.hushline,Hushline,1.0.0,iphoneos-arm64
 com.antonym.lineup,Lineup,1.1.0,iphoneos-arm64
